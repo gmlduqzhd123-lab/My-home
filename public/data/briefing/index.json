@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "date": "2026-12-10",
+      "status": "ok",
+      "newTradesTotal": 3
+    },
+    {
       "date": "2026-12-09",
       "status": "ok",
       "newTradesTotal": 12
