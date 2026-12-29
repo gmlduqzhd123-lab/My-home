@@ -5,10 +5,10 @@
     "name": "순천시",
     "lawdCd": "12150"
   },
-  "generatedAt": "2026-12-27T07:48:58+09:00",
-  "lastAttemptAt": "2026-12-28T07:53:45+09:00",
-  "lastAttemptStatus": "failed",
-  "lastAttemptMessage": "모든 달의 조회에 실패했습니다 (12개월).",
+  "generatedAt": "2026-12-29T11:25:29+09:00",
+  "lastAttemptAt": "2026-12-29T11:25:29+09:00",
+  "lastAttemptStatus": "ok",
+  "lastAttemptMessage": null,
   "months": [
     {
       "ym": "2021-12",
@@ -308,86 +308,86 @@
       "ym": "2026-01",
       "count": 365,
       "cancelled": 20,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-02",
       "count": 295,
       "cancelled": 12,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-03",
       "count": 368,
       "cancelled": 16,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-04",
       "count": 314,
       "cancelled": 21,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-05",
       "count": 338,
       "cancelled": 25,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-06",
       "count": 296,
       "cancelled": 13,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-07",
       "count": 295,
       "cancelled": 13,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-08",
       "count": 225,
       "cancelled": 8,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-09",
       "count": 239,
       "cancelled": 7,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-10",
       "count": 296,
       "cancelled": 13,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-11",
-      "count": 262,
-      "cancelled": 5,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "count": 261,
+      "cancelled": 6,
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     },
     {
       "ym": "2026-12",
-      "count": 127,
+      "count": 151,
       "cancelled": 1,
-      "fetchedAt": "2026-12-27T07:48:58+09:00"
+      "fetchedAt": "2026-12-29T11:25:29+09:00"
     }
   ],
   "rentMonths": [],
   "rentMessage": "인증 실패(HTTP 403). 인증키와 활용신청 승인 상태를 확인하세요.",
   "totals": {
-    "trades": 16225,
-    "cancelled": 961,
+    "trades": 16248,
+    "cancelled": 962,
     "complexes": 175,
     "geocoded": 175,
     "rents": 0
   },
   "lawdCounts": {
-    "12150": 3574
+    "12150": 3598
   },
   "sources": [
     {
