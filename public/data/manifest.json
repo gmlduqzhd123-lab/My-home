@@ -6,9 +6,9 @@
     "lawdCd": "12150"
   },
   "generatedAt": "2026-12-31T09:28:41+09:00",
-  "lastAttemptAt": "2026-12-31T09:28:41+09:00",
-  "lastAttemptStatus": "ok",
-  "lastAttemptMessage": null,
+  "lastAttemptAt": "2027-01-01T09:39:24+09:00",
+  "lastAttemptStatus": "failed",
+  "lastAttemptMessage": "모든 달의 조회에 실패했습니다 (12개월).",
   "months": [
     {
       "ym": "2021-12",
